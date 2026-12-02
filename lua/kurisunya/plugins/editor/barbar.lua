@@ -24,7 +24,7 @@ end
 spec.opts = function()
   local opts = {
     animation = false,
-    tabpages = false,
+    tabpages = true,
     highlight_visible = true,
     modified = { button = Icons.git.modified },
     focus_on_close = "left",
@@ -57,12 +57,5 @@ spec.config = function(opts)
   require("barbar").setup(opts)
   Utils.keymap.set_maps(maps)
 end
-
-PicoPack.opts_extend("diffview.nvim", {
-  custom = {
-    view_opened_hooks = { function() Utils.keymap.del_maps(maps) end },
-    view_close_hooks = { function() Utils.keymap.set_maps(maps) end },
-  },
-}, { extend = { "custom.view_opened_hooks", "custom.view_close_hooks" } })
 
 PicoPack.register(spec)

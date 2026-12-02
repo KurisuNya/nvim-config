@@ -60,7 +60,10 @@ spec.opts = function()
       window = { border = Config.border_style },
     },
     completion = {
-      menu = { border = Config.border_style },
+      menu = {
+        direction_priority = { "n", "s" },
+        border = Config.border_style,
+      },
       accept = { auto_brackets = { enabled = false } },
       list = { selection = { preselect = false, auto_insert = true } },
       documentation = {

@@ -104,49 +104,6 @@ end
 
 spec.init = function() vim.g.diffview_opened = false end
 
-local open_hooks = {}
-local close_hooks = {}
-local original_buffers = {}
-
-local function get_buffers()
-  local buffers = {}
-  for _, buffer in ipairs(vim.api.nvim_list_bufs()) do
-    if vim.api.nvim_buf_is_valid(buffer) and vim.bo[buffer].buflisted then
-      table.insert(buffers, buffer)
-    end
-  end
-  return buffers
-end
-
-local view_opened_hook = function()
-  vim.g.diffview_opened = true
-  for _, func in ipairs(open_hooks) do
-    func()
-  end
-  for _, buffer in ipairs(get_buffers()) do
-    vim.bo[buffer].buflisted = false
-    original_buffers[buffer] = true
-  end
-end
-
-local view_close_hook = function()
-  vim.g.diffview_opened = false
-  for _, func in ipairs(close_hooks) do
-    func()
-  end
-  for _, buffer in ipairs(get_buffers()) do
-    if not original_buffers[buffer] then
-      vim.api.nvim_buf_delete(buffer, { force = true })
-    end
-  end
-  for _, buffer in ipairs(vim.tbl_keys(original_buffers)) do
-    if vim.api.nvim_buf_is_valid(buffer) then
-      vim.bo[buffer].buflisted = true
-    end
-  end
-  original_buffers = {}
-end
-
 spec.opts = function()
   return {
     custom = {
@@ -167,17 +124,11 @@ spec.opts = function()
       help_panel = help_panel_mappings(),
       option_panel = option_panel_mappings(),
     },
+    hooks = { diff_buf_win_enter = function() vim.wo[0][0].wrap = false end },
   }
 end
 
 spec.config = function(opts)
-  open_hooks = opts.custom.view_opened_hooks
-  close_hooks = opts.custom.view_close_hooks
-  opts.hooks = {
-    view_opened = view_opened_hook,
-    view_closed = view_close_hook,
-    diff_buf_win_enter = function() vim.wo[0][0].wrap = false end,
-  }
   require("diffview").setup(opts)
   Utils.keymap.set_maps(maps)
 end

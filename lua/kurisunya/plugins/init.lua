@@ -60,6 +60,7 @@ require("kurisunya.plugins.colorscheme.gruvbox-material")
 -- └────────┘
 
 require("kurisunya.plugins.editor.which-key")
+require("kurisunya.plugins.editor.scope")
 require("kurisunya.plugins.editor.barbar")
 require("kurisunya.plugins.editor.lualine")
 require("kurisunya.plugins.editor.neo-tree")
@@ -132,7 +133,6 @@ require("kurisunya.plugins.language.lang.toml")
 require("kurisunya.plugins.language.lang.xml")
 require("kurisunya.plugins.language.lang.zig")
 
-PicoPack.start()
-if Config.clean_unmanaged_plugins then
+if PicoPack.start() and Config.clean_unmanaged_plugins then
   PicoPack.clean()
 end

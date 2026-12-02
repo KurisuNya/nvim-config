@@ -4,7 +4,7 @@ PicoPack.opts_extend("nvim-treesitter", {
 
 vim.api.nvim_create_autocmd("BufWinEnter", {
   group = Utils.autocmd.new_group("markdown_win_options"),
-  pattern = "markdown",
+  pattern = "*.md",
   callback = function() vim.wo[0][0].wrap = true end,
 })
 
