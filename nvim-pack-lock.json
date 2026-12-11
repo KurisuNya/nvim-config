@@ -1,7 +1,7 @@
 {
   "plugins": {
     "LuaSnip": {
-      "rev": "0abc8f390b278c3b4aabc4c004ac8a088b65cf24",
+      "rev": "8f449f085441b134cc7c14f7b4cb55b881f6871a",
       "src": "https://github.com/L3MON4D3/LuaSnip"
     },
     "barbar.nvim": {
@@ -9,11 +9,11 @@
       "src": "https://github.com/romgrk/barbar.nvim"
     },
     "blink.cmp": {
-      "rev": "775f04214f163b3f8e0f0e464b5b437a363485e4",
+      "rev": "548789e0c5c799405d78fca3c89b2f855c1e5d10",
       "src": "https://github.com/saghen/blink.cmp"
     },
     "blink.lib": {
-      "rev": "5c8115d95a46aaaf5097fb375d9ef934de0da8d4",
+      "rev": "e53ebc7dbb1794c97788c85c7c6100c0403ff586",
       "src": "https://github.com/saghen/blink.lib"
     },
     "clipboard-image.nvim": {
@@ -25,15 +25,15 @@
       "src": "https://github.com/KurisuNya/colorschemes.nvim"
     },
     "conform.nvim": {
-      "rev": "016802de402556da54c36bd7359b441266b01cdd",
+      "rev": "a4938f667f36de219b97becb363c6d2296150ef2",
       "src": "https://github.com/stevearc/conform.nvim"
     },
     "copilot.lua": {
-      "rev": "59403aefb11f2522217ac3926c9f262a2cf789d8",
+      "rev": "6b47f917629df67daaf8219248f93df942a5657c",
       "src": "https://github.com/zbirenbaum/copilot.lua"
     },
     "diffview.nvim": {
-      "rev": "6b51ca09103ca24ad11da718c83800203ab48138",
+      "rev": "8d2a7b28a38e91fea163e27da7dc2fd885e708ff",
       "src": "https://github.com/dlyongemallo/diffview.nvim"
     },
     "fcitx.nvim": {
@@ -50,7 +50,7 @@
       "version": ">=0.0.0"
     },
     "gitsigns.nvim": {
-      "rev": "8ea60d7e3a4379bc1700231d4e5c8869175a6967",
+      "rev": "c932f605baf74156ecfd2f6de4e498cdb815e310",
       "src": "https://github.com/lewis6991/gitsigns.nvim"
     },
     "grug-far.nvim": {
@@ -82,7 +82,7 @@
       "src": "https://codeberg.org/andyg/leap.nvim"
     },
     "lspsaga.nvim": {
-      "rev": "cf6fc9473bba1d332eda9887855ea29ed9b37701",
+      "rev": "4ebacf8139dea3e63ab8b047f60f7dd1a9a92623",
       "src": "https://github.com/nvimdev/lspsaga.nvim"
     },
     "lualine.nvim": {
@@ -90,7 +90,7 @@
       "src": "https://github.com/nvim-lualine/lualine.nvim"
     },
     "markdown-table-mode.nvim": {
-      "rev": "0b768b58ec45afb7cb091175e837b7f5461663af",
+      "rev": "c49e9ec7e55f4fb53668b1be197a5042c16030b4",
       "src": "https://github.com/Kicamon/markdown-table-mode.nvim"
     },
     "mason-nvim-dap.nvim": {
@@ -163,7 +163,7 @@
       "src": "https://github.com/KurisuNya/nvim-gtd"
     },
     "nvim-lspconfig": {
-      "rev": "f3734e9e8c25ca94196296d53d3bc861057a1582",
+      "rev": "06aa01dd2fbc5ae0b0da17789c04d1a2c793e731",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nvim-nio": {
@@ -183,7 +183,7 @@
       "src": "https://github.com/nguyenvukhang/nvim-toggler"
     },
     "nvim-treesitter": {
-      "rev": "d3b72927d068ca6d30a7e2abf2eea660a14414a9",
+      "rev": "a7250f678e38943f12cd72c6d962ad564626c0aa",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter",
       "version": "'main'"
     },
@@ -213,7 +213,7 @@
       "version": "'pre_release'"
     },
     "quicker.nvim": {
-      "rev": "4a6883cb13fe097a20a046eb55f6dffd239276e3",
+      "rev": "1f2d24cba52d2cd6ab48a99a8a62df7e67a9cb69",
       "src": "https://github.com/stevearc/quicker.nvim"
     },
     "scope.nvim": {
@@ -221,11 +221,11 @@
       "src": "https://github.com/tiagovla/scope.nvim"
     },
     "sidekick.nvim": {
-      "rev": "3d80a47e6375f6d647c9695d3afea6fa1b3275df",
+      "rev": "eceeccc458b7ffc5fb90da431cfd8d7fa49e56e1",
       "src": "https://github.com/folke/sidekick.nvim"
     },
     "snacks.nvim": {
-      "rev": "882c996cf28183f4d63640de0b4c02ec886d01f2",
+      "rev": "e620d0144be6c3fba16026e94a98d4a56d56f1d1",
       "src": "https://github.com/folke/snacks.nvim"
     },
     "sniprun": {
@@ -233,7 +233,7 @@
       "src": "https://github.com/michaelb/sniprun"
     },
     "stickybuf.nvim": {
-      "rev": "9e00edfd94baef4a78b4248ae8309a2d4943f118",
+      "rev": "a788fdc918e3946a6c731b424530c3f6ab54f512",
       "src": "https://github.com/stevearc/stickybuf.nvim"
     },
     "suda.vim": {

@@ -106,10 +106,6 @@ spec.init = function() vim.g.diffview_opened = false end
 
 spec.opts = function()
   return {
-    custom = {
-      view_opened_hooks = {},
-      view_close_hooks = {},
-    },
     enhanced_diff_hl = true,
     show_help_hints = false,
     file_panel = {
